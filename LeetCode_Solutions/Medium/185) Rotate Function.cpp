@@ -2,20 +2,20 @@ class Solution {
 public:
     int maxRotateFunction(vector<int>& nums) {
         int n = nums.size();
-        int sum = 0, f = 0;
+        long long sum = 0, f = 0;
 
         for (int i = 0; i < n; i++) {
             sum += nums[i];
-            f += i * nums[i];
+            f += 1LL * i * nums[i];
         }
 
-        int ans = f;
+        long long ans = f;
 
         for (int i = 1; i < n; i++) {
-            f = f + sum - n * nums[n - i];
+            f = f + sum - 1LL * n * nums[n - i];
             ans = max(ans, f);
         }
 
-        return ans;
+        return (int)ans;
     }
 };
