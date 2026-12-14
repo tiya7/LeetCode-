@@ -1,12 +1,6 @@
 class Solution {
 public:
     int integerReplacement(int n) {
-        
-    }
-};
-class Solution {
-public:
-    int integerReplacement(int n) {
         long long num = n;
         int count = 0;
 
