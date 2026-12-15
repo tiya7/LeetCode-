@@ -1,11 +1,5 @@
 class Solution {
 public:
-    vector<double> calcEquation(vector<vector<string>>& equations, vector<double>& values, vector<vector<string>>& queries) {
-        
-    }
-};
-class Solution {
-public:
     unordered_map<string, vector<pair<string, double>>> adj;
 
     double dfs(string src, string dest, unordered_set<string>& visited) {
