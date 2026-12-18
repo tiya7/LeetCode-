@@ -1,10 +1,6 @@
 class Solution {
 public:
     string removeKdigits(string num, int k) {
-        
-class Solution {
-public:
-    string removeKdigits(string num, int k) {
         string st = "";
 
         for (char c : num) {
